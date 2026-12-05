@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Danielle Dujunco Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Questrial&family=Pinyon+Script&display=swap">
+<style>
+/* VOICE everyday-professional: a student's case study an employer can scan in a minute
+   IDEA a thrift tag: kraft-yellow tags, string holes, price-tag figures, the brand's own colours
+   PICTURE a pinned collage of the real Instagram posts, plus a goals-vs-results tag rail and a views chart
+   COLOUR dark green ground fields, muted yellow tags, warm off-white paper, brown accent
+   TYPE Questrial headings, DM Sans text, Pinyon Script for the name only
+   LAYOUT laptop: name and summary over a full-width collage; phone: name, collage strip, sections stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ECECE6,#10231A);--paper:light-dark(#F7F6F1,#173022);--ink:light-dark(#1F3D24,#E9EDE4);--soft:light-dark(#4A5E4E,#B7C6B6);--green:light-dark(#1F3D24,#0B1A12);--on-green:#ECECE6;--tag:#E8CF63;--tag-ink:#1F3D24;--brown:light-dark(#7A4E2D,#D9A57B);--rule:light-dark(#D3D6CB,#2C4A35)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'DM Sans',Arial,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Questrial,Arial,sans-serif;font-weight:400;line-height:1.08;letter-spacing:-.02em;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,44px)}h3{font-size:22px}
+p{margin:0 0 12px;max-width:68ch}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+a{color:inherit}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:sticky;top:0;z-index:5;background:var(--green);color:var(--on-green)}
+.nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding:12px max(5vw,16px)}
+.nav b{font-family:Questrial,Arial,sans-serif;font-weight:400;font-size:18px;margin-right:auto}
+.nav a{color:var(--on-green);text-decoration:none;font-size:15px;padding:10px 0;border-bottom:2px solid transparent}
+.nav a:hover,.nav a:focus-visible{border-color:var(--tag);outline:none}
+</style>
+<nav class="nav" aria-label="Sections"><div class="wrap">
+<b>Danielle Dujunco</b>
+<a href="#problem">Problem</a><a href="#solution">Solution</a><a href="#results">Results</a><a href="#limits">Limitations</a><a href="#learned">What I learned</a><a href="#contact">Contact</a>
+</div></nav>
+
+<style>
+.hero{background:var(--green);color:var(--on-green);padding-bottom:0}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px 56px;align-items:end}
+.script{font-family:'Pinyon Script',cursive;font-size:clamp(56px,8vw,104px);line-height:1;margin:0 0 6px;color:var(--tag)}
+.hero h1{font-size:clamp(34px,4.6vw,52px);color:var(--on-green)}
+.hero .sum{color:#CFD9CC;font-size:17px;margin:0}
+.hero .sum strong{color:var(--on-green)}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.facts span{background:rgba(236,236,230,.1);border:1px solid rgba(236,236,230,.25);border-radius:40px;padding:6px 14px;font-size:14px;white-space:nowrap}
+.wall{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:16px;margin-top:40px;align-items:end;transform:translateY(48px)}
+.wall figure{margin:0;background:#F7F6F1;padding:8px 8px 10px;border-radius:4px;box-shadow:0 10px 24px rgba(0,0,0,.28);position:relative}
+.wall figure::before{content:"";position:absolute;top:-7px;left:50%;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--tag);box-shadow:0 2px 3px rgba(0,0,0,.35)}
+.wall img{aspect-ratio:4/5;object-fit:cover;width:100%;border-radius:2px}
+.wall figcaption{font-size:13px;color:#1F3D24;padding-top:6px;line-height:1.3}
+.wall figure:nth-child(odd){transform:rotate(-2deg)}.wall figure:nth-child(even){transform:rotate(1.6deg) translateY(-14px)}
+.after-hero{height:48px}
+@media(max-width:900px){.wall{grid-template-columns:repeat(3,minmax(0,1fr))}.wall figure:nth-child(n+4){display:none}}
+@media(max-width:700px){.hero .top{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.wall{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding:12px 4px 18px;transform:none}.wall figure{flex:0 0 62%;scroll-snap-align:start}.wall figure:nth-child(n+4){display:block}.after-hero{height:0}}
+</style>
+<header class="band hero" id="top"><div class="wrap">
+<div class="top">
+<div>
+<p class="script">Thrift and Found</p>
+<h1>I built a small business from scratch and measured it honestly</h1>
+</div>
+<div>
+<p class="sum">A curated thrift bundle service I launched for <strong>BUSI 4336</strong> (Fall 2026). I set the goals, built the brand, sold to real customers and tracked every sale, cost and view.</p>
+<div class="facts"><span>4 bundles sold</span><span>$190 in sales</span><span>$55.45 profit</span><span>1,492 post views</span></div>
+</div>
+</div>
+<div class="wall" aria-label="Posts from the @dathriftandfound Instagram page">
+<figure><img src="img/cover.jpg" alt="Launch post with lace-framed Thrift and Found logo"><figcaption>Launch post</figcaption></figure>
+<figure><img src="img/how.jpg" alt="Post explaining how the service works in three steps"><figcaption>How it works</figcaption></figure>
+<figure><img src="img/prices.jpg" alt="Post listing bundle prices of $40, $70 and $100"><figcaption>Pricing</figcaption></figure>
+<figure><img src="img/wanted.jpg" alt="Collage of what a customer wanted"><figcaption>What she wanted</figcaption></figure>
+<figure><img src="img/got.jpg" alt="The thrifted bundle the customer received"><figcaption>What she got</figcaption></figure>
+<figure><img src="img/effort_hq.jpg" alt="Bundle post: Effort. Feminine. Timeless."><figcaption>Bundle drop</figcaption></figure>
+</div>
+</div></header>
+<div class="after-hero" aria-hidden="true"></div>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 64px;align-items:start}
+.lead{font-size:20px;line-height:1.45;font-family:Questrial,Arial,sans-serif;margin:16px 0 20px}
+.tag{position:relative;background:var(--tag);color:var(--tag-ink);border-radius:6px 18px 18px 6px;padding:22px 24px 22px 44px}
+.tag::before{content:"";position:absolute;left:16px;top:50%;width:12px;height:12px;margin-top:-6px;border-radius:50%;background:var(--bg);box-shadow:inset 0 0 0 2px rgba(31,61,36,.35)}
+.tag h3{margin-bottom:8px}
+.tag ul{margin:0;padding-left:18px}.tag li{margin:4px 0}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" id="problem"><div class="wrap two">
+<div>
+<h2>Problem statement</h2>
+<p class="lead">Thrifting is affordable, sustainable and unique, but it takes hours, and the pieces you want are hard to find in your style and size.</p>
+<p>Many people, mainly young women with a clear personal style, like secondhand clothing but don’t have the time or energy to dig through racks. Resale apps like Depop still make you do the searching. I wanted to find out whether people would pay someone to do that searching for them.</p>
+</div>
+<div class="tag">
+<h3>The question I set out to answer</h3>
+<p>Can a personal, curated thrift service attract paying customers, grow an audience on Instagram and cover its own costs within one semester?</p>
+</div>
+</div></section>
+
+<style>
+.sol{background:var(--paper);border-block:1px solid var(--rule)}
+.steps{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:14px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;align-items:center;counter-increment:s}
+.steps li::before{content:counter(s);width:44px;height:44px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-family:Questrial,Arial,sans-serif;font-size:20px}
+.prices{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:24px}
+.prices div{border:1px solid var(--rule);border-radius:10px;padding:14px;background:var(--bg)}
+.prices b{display:block;font-family:Questrial,Arial,sans-serif;font-weight:400;font-size:clamp(28px,3vw,36px);color:var(--brown)}
+.prices span{font-size:14px;color:var(--soft)}
+.brand{display:grid;grid-template-columns:minmax(0,160px) minmax(0,1fr);gap:20px;margin-top:28px;align-items:center}
+.brand img{border-radius:10px;aspect-ratio:1;object-fit:cover}
+.sw{display:flex;gap:8px;margin:10px 0}
+.sw i{width:36px;height:36px;border-radius:8px;border:1px solid var(--rule)}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.pair figure{margin:0}.pair img{border-radius:10px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.pair figcaption{font-size:14px;color:var(--soft);margin-top:6px}
+</style>
+<section class="band sol" id="solution"><div class="wrap">
+<h2>The solution: custom thrift bundles</h2>
+<div class="two" style="margin-top:20px">
+<div>
+<p>I built Thrift and Found, a service where I shop local thrift stores for one customer at a time, and ran it entirely through Instagram (@dathriftandfound).</p>
+<ol class="steps">
+<li>The customer shares their style, size, budget and inspiration photos</li>
+<li>I search local thrift stores for matching pieces</li>
+<li>The customer approves the pieces</li>
+<li>I buy them and deliver the bundle, with free local pickup</li>
+</ol>
+<div class="prices">
+<div><b>$40</b><span>3–4 items</span></div>
+<div><b>$70</b><span>5–7 items</span></div>
+<div><b>$100</b><span>8–10 items</span></div>
+</div>
+<div class="brand">
+<img src="img/logo.jpg" alt="Thrift and Found ticket logo">
+<div>
+<h3>Brand identity</h3>
+<div class="sw" aria-label="Brand colours: muted yellow, cream, brown, dark green"><i style="background:#E8CF63"></i><i style="background:#F4ECDA"></i><i style="background:#6B4A33"></i><i style="background:#1F3D24"></i></div>
+<p style="margin:0">Warm, playful, vintage-inspired and personal. Message: “Good finds, made for you.” Every post uses the same colours, collage graphics and ticket logo.</p>
+</div>
+</div>
+</div>
+<div>
+<h3 style="margin-bottom:12px">Signature post: what she wanted vs. what she got</h3>
+<div class="pair">
+<figure><img src="img/inspo.jpg" alt="A customer’s inspiration photos"><figcaption>Customer’s inspiration</figcaption></figure>
+<figure><img src="img/found.jpg" alt="The thrifted pieces I found for her"><figcaption>What I found</figcaption></figure>
+</div>
+<p style="margin-top:14px">Every sale became a reveal post, so each delivered bundle also worked as proof of quality for the next customer.</p>
+</div>
+</div>
+</div></section>
+
+<style>
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:14px;margin:24px 0 36px}
+.kpi{background:var(--green);color:var(--on-green);border-radius:12px;padding:18px 20px}
+.kpi b{display:block;font-family:Questrial,Arial,sans-serif;font-weight:400;font-size:clamp(32px,4vw,44px);color:var(--tag);line-height:1.1;white-space:nowrap}
+.kpi span{font-size:14px;color:#CFD9CC}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--rule);vertical-align:top}
+th{font-weight:700;font-size:14px;color:var(--soft)}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.st{font-weight:700;white-space:nowrap}
+.met{color:light-dark(#2E5E86,#8FC1EA)}.part{color:light-dark(#8A6510,#E8CF63)}.miss{color:var(--brown)}
+.charts{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;margin-top:44px}
+.bars{display:grid;gap:10px;margin-top:14px}
+.bar{display:grid;grid-template-columns:7.5em minmax(0,1fr) 3.2em;gap:10px;align-items:center;font-size:14px}
+.bar i{display:block;height:26px;border-radius:4px;background:color-mix(in srgb,var(--ink) 25%,transparent)}
+.bar.hi i{background:var(--brown)}.bar.hi{font-weight:700}
+.bar em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums}
+.note{font-size:14px;color:var(--soft);margin-top:10px}
+@media(max-width:820px){.charts{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){table{font-size:13px}th,td{padding:8px 6px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flex;justify-content:space-between;gap:12px;border:0;padding:3px 0;text-align:right}.stack td::before{content:attr(data-l);color:var(--soft);text-align:left}}
+</style>
+<section class="band" id="results"><div class="wrap">
+<h2>Results: views beat the goal, sales came close, reach is the gap</h2>
+<div class="kpis">
+<div class="kpi"><b>4 of 5</b><span>bundles sold vs. goal</span></div>
+<div class="kpi"><b>$55.45</b><span>profit on $190 in sales (29%)</span></div>
+<div class="kpi"><b>1,492</b><span>views across 5 posts</span></div>
+<div class="kpi"><b>~33%</b><span>average engagement rate</span></div>
+</div>
+
+<h3 style="margin-bottom:10px">Goals vs. results</h3>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Goal</th><th>Why I chose it</th><th>Result</th><th>Status</th></tr></thead>
+<tbody id="goals"></tbody>
+</table></div>
+
+<div class="charts">
+<div>
+<h3>Shared posts reached far more people</h3>
+<div class="bars" id="views" aria-label="Views per post"></div>
+<p class="note">59% of Post 2’s views came from Stories after people shared it. It also drew 32 profile visits; the others drew 0–8. Source: Instagram Insights, 10/28.</p>
+</div>
+<div>
+<h3>Profit per bundle</h3>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Bundle</th><th class="n">Price</th><th class="n">Cost</th><th class="n">Profit</th></tr></thead>
+<tbody id="profit"></tbody>
+</table></div>
+<p class="note">Costs from my sales tracker. My time spent thrifting is not counted.</p>
+</div>
+</div>
+</div></section>
+
+<style>
+.lim{background:var(--green);color:var(--on-green)}
+.lim h2{color:var(--on-green)}
+.verdict{font-family:Questrial,Arial,sans-serif;font-size:clamp(20px,2.2vw,24px);line-height:1.4;max-width:62ch;margin:16px 0 32px;color:#DCE3D6}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:16px}
+.card{background:rgba(236,236,230,.07);border:1px solid rgba(236,236,230,.18);border-radius:12px;padding:20px}
+.card h3{color:var(--tag);margin-bottom:8px;font-size:20px}
+.card p{color:#CFD9CC;margin:0;font-size:15px}
+</style>
+<section class="band lim" id="limits"><div class="wrap">
+<h2>Did it solve the problem? Partly, and here is why</h2>
+<p class="verdict">For the customers who used it, yes: four people got bundles built around their own inspiration photos without thrifting themselves. As a business, it proved demand but not yet growth beyond my own network.</p>
+<div class="cards">
+<div class="card"><h3>Reach</h3><p>All 4 buyers came from friends, classmates and local contacts. With 33 followers, organic Instagram reach stayed small, and I didn’t make a sale to a stranger.</p></div>
+<div class="card"><h3>Time</h3><p>One semester is a short test. A few weeks of posting can’t show whether demand holds or grows over months.</p></div>
+<div class="card"><h3>Pricing and costs</h3><p>My proposal price of $20–30 was too low. Even at $40, one bundle cost $40.69 to source, and none of my prices account for hours spent thrifting.</p></div>
+<div class="card"><h3>Supply</h3><p>Thrift inventory is random. Finding pieces for a specific style takes several trips, so the service is hard to scale for one person.</p></div>
+<div class="card"><h3>One channel</h3><p>Instagram was my only storefront, so results depended on its algorithm. My reel got the fewest views of all five posts.</p></div>
+<div class="card"><h3>Small data</h3><p>Four sales and five posts are a small sample. The patterns I found point the way but aren’t proof.</p></div>
+</div>
+</div></section>
+
+<style>
+.learn{display:grid;grid-template-columns:repeat(auto-fit,minmax(16em,1fr));gap:20px 32px;margin-top:24px}
+.learn div{border-top:3px solid var(--tag);padding-top:14px}
+.learn h3{margin-bottom:8px;font-size:20px}
+.learn p{color:var(--soft);font-size:15px}
+.next{margin-top:36px;background:var(--paper);border:1px solid var(--rule);border-radius:12px;padding:22px 24px}
+.next ul{margin:8px 0 0;padding-left:20px;columns:2 18em;column-gap:32px}.next li{margin:6px 0;break-inside:avoid}
+</style>
+<section class="band" id="learned"><div class="wrap">
+<h2>What I learned in BUSI 4336</h2>
+<div class="learn">
+<div><h3>Pick metrics that fit the stage</h3><p>Raw likes look weak with 30 followers. I switched to engagement rate (likes ÷ followers), which showed my posts performing at about 33%.</p></div>
+<div><h3>Use data to change course</h3><p>Tracking cost per bundle showed my planned price wouldn’t cover costs, so I raised prices to tiers of $40, $70 and $100.</p></div>
+<div><h3>Brand consistency builds recognition</h3><p>One palette, one logo and one repeatable post format made every sale double as marketing.</p></div>
+<div><h3>Distribution beats format</h3><p>The post people shared to Stories got about 4× the views of my reel. Getting customers to share matters more than chasing new formats.</p></div>
+<div><h3>Know your real audience</h3><p>My buyers were mainly women in my own network, exactly the starting audience I planned. Growing past it needs a deliberate strategy.</p></div>
+<div><h3>Be honest about results</h3><p>Reporting goals I missed alongside goals I met made the evaluation credible and pointed straight to what to fix.</p></div>
+</div>
+<div class="next">
+<h3>If I keep growing it</h3>
+<ul>
+<li>Ask every buyer to share and tag the page at pickup</li>
+<li>Post try-on and thrift-haul reels with local hashtags</li>
+<li>Set a sourcing budget for each bundle size</li>
+<li>Follow up with the 6 people who asked but haven’t bought</li>
+<li>Track my time as a cost, not just purchases</li>
+<li>Test a second channel beyond Instagram</li>
+</ul>
+</div>
+</div></section>
+
+<style>
+.foot{background:var(--green);color:var(--on-green)}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:end}
+.foot h2{color:var(--on-green)}
+.foot p{color:#CFD9CC;margin:10px 0 0}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:40px;background:var(--tag);color:#1F3D24;text-decoration:none;font-weight:700}
+.btn:focus-visible{outline:3px solid #ECECE6;outline-offset:3px}
+.small{grid-column:1/-1;font-size:13px;color:#9DB09E;border-top:1px solid rgba(236,236,230,.18);padding-top:16px;margin-top:12px}
+@media(max-width:600px){.foot .wrap{grid-template-columns:minmax(0,1fr)}}
+</style>
+<footer class="band foot" id="contact"><div class="wrap">
+<div>
+<h2>Thanks for looking</h2>
+<p>See the business in action on Instagram at @dathriftandfound.</p>
+</div>
+<a class="btn" href="https://www.instagram.com/dathriftandfound/">Visit @dathriftandfound</a>
+<p class="small">Danielle Dujunco · BUSI 4336 Final Portfolio · Fall 2026. Instagram figures as of 10/28; sales and costs from my own tracker.</p>
+</div></footer>
+
+<script>
+{
+const goals=[
+["5+ bundle purchases","Proves people will pay","4 sold, $190 in sales","Close","part"],
+["20+ people interested or reached","Shows demand beyond buyers","10 interested; one post reached 383 accounts","Met on reach","met"],
+["100+ views per post","The page was my promotional deliverable","181–732 per post, 1,492 total","Exceeded","met"],
+["50 followers","Instagram is my only storefront","33 followers","Not met","miss"],
+["A sale outside my friends","Proves strangers will pay","1 Instagram inquiry, no sale yet","Not yet","miss"],
+["Every bundle covers its costs","The business must pay for itself","3 of 4 profitable, $55.45 total","Partly","part"]
+];
+const views=[["Post 1",195],["Post 2 (shared)",732,1],["Post 3",199],["Post 4",185],["Reel",181]];
+const bundles=[["1 · 5–7 items",70,52.78],["2 · 3–4 items",40,20.11],["3 · 3–4 items",40,40.69],["4 · 3–4 items",40,20.97]];
+const m=v=>(v<0?"−$":"$")+Math.abs(v).toFixed(2);
+document.getElementById("goals").innerHTML=goals.map(g=>`<tr><td data-l="Goal"><b>${g[0]}</b></td><td data-l="Why">${g[1]}</td><td data-l="Result">${g[2]}</td><td data-l="Status" class="st ${g[4]}">${g[3]}</td></tr>`).join("");
+const max=Math.max(...views.map(v=>v[1]));
+document.getElementById("views").innerHTML=views.map(v=>`<div class="bar${v[2]?" hi":""}"><span>${v[0]}</span><i style="width:${(v[1]/max*100).toFixed(1)}%"></i><em>${v[1]}</em></div>`).join("");
+let tp=0,tc=0;
+const rows=bundles.map(b=>{const p=b[1]-b[2];tp+=b[1];tc+=b[2];return `<tr><td data-l="Bundle">${b[0]}</td><td data-l="Price" class="n">$${b[1]}</td><td data-l="Cost" class="n">${m(b[2])}</td><td data-l="Profit" class="n${p<0?" miss":""}">${p<0?m(p)+" loss":"+"+m(p)}</td></tr>`});
+rows.push(`<tr><td data-l="Bundle"><b>Total</b></td><td data-l="Price" class="n"><b>$${tp}</b></td><td data-l="Cost" class="n"><b>${m(tc)}</b></td><td data-l="Profit" class="n"><b>+${m(tp-tc)}</b></td></tr>`);
+document.getElementById("profit").innerHTML=rows.join("");
+}
+</script>
+</body>
+</html>
